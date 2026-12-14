@@ -1,0 +1,27 @@
+=== 1. VECTOR SHAPES ===
+Vector shape: (2,)
+Column shape: (2, 1)
+They contain the same values but have different shapes.
+
+=== 2. MATRIX MULTIPLICATION ===
+Element-wise a * b:
+[[ 4  2]
+ [ 0 15]]
+Matrix product a @ b:
+[[ 8 11]
+ [ 6 15]]
+Expected matrix product: [[8, 11], [6, 15]]
+
+=== 3. OUTLIER AND CORRELATION CHECK ===
+Original Pearson correlation: 0.995
+Correlation after changing last hour to 25: 0.6821
+Check paired rows and investigate unusual observations before interpreting correlation.
+
+=== 4. GRADIENT DESCENT FIRST-STEP CHECK ===
+Initial weight: 0.0
+Gradient at initial weight: -18.666667
+Weight after first update: 0.933333
+Hand check: gradient = -56/3; updated weight = 0.933333...
+
+=== 5. CONSTANT-VECTOR CORRELATION ===
+Correlation is undefined: standard deviation is zero.
